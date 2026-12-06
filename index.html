@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Стигма — салон оптики в Каспийске: очки, линзы, проверка зрения</title>
+<meta name="description" content="Салон оптики «Стигма» в Каспийске. Проверка зрения у офтальмолога, оправы Ray-Ban, Vogue, Armani Exchange, линзы ZEISS, детский кабинет охраны зрения и своя мастерская. Ул. Магомедали Магомеджанова, 3. Ежедневно 9:00–19:00.">
+<meta name="theme-color" content="#f2efe8">
+<meta property="og:title" content="Стигма — оптика в Каспийске">
+<meta property="og:description" content="Очки в 3D, проверка зрения, детский кабинет и мастерская. Ежедневно 9:00–19:00.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://nariman67.github.io/stigma/img/og.jpg">
+<meta property="og:url" content="https://nariman67.github.io/stigma/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geologica-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="js/vendor/three.core.min.js">
+<link rel="modulepreload" href="js/vendor/three.module.min.js">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Optician","name":"Стигма","description":"Салон оптики и кабинет охраны зрения детей","telephone":"+7 938 201-55-58","address":{"@type":"PostalAddress","streetAddress":"ул. Магомедали Магомеджанова, 3","addressLocality":"Каспийск","addressRegion":"Республика Дагестан","postalCode":"368300","addressCountry":"RU"},"openingHours":"Mo-Su 09:00-19:00","paymentAccepted":"Наличные, карта, перевод, QR-код"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="Стигма, на главную">
+    <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="3.6" fill="currentColor"/></svg>
+    <span class="logo-word">Стигма</span>
+    <span class="logo-city">оптика · Каспийск</span>
+  </a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#vitrina">Очки в 3D</a>
+    <a href="#linzy">Линзы</a>
+    <a href="#deti">Детям</a>
+    <a href="#proverka">Проверка зрения</a>
+    <a href="#masterskaya">Мастерская</a>
+    <a href="#kontakty">Контакты</a>
+  </nav>
+  <a class="hd-phone" href="tel:+79382015558">+7 938 201-55-58</a>
+  <button class="btn btn-sun hd-cta" type="button" data-book>Записаться</button>
+  <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. Первый экран ============ -->
+<section class="hero intro" id="top" aria-label="Салон оптики Стигма">
+  <canvas class="hero-gl" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <p class="eyebrow">Салон оптики «Стигма» · Каспийск</p>
+    <h1 class="hero-title"><span>Мир</span> <span>в фокусе</span></h1>
+    <p class="hero-lead">Проверим зрение, подберём оправу под ваше лицо и соберём очки в своей мастерской. Для детей у нас отдельный кабинет охраны зрения.</p>
+    <div class="hero-cta">
+      <button class="btn btn-ink" type="button" data-book="Проверка зрения">Записаться на проверку</button>
+      <a class="btn btn-line" href="#vitrina">Очки в 3D</a>
+    </div>
+    <ul class="hero-facts">
+      <li><b>4,9</b><span>57 оценок в 2ГИС</span></li>
+      <li><b>1998</b><span>год, когда открылась сеть «Стигма»</span></li>
+      <li><b>9–19</b><span>каждый день, без выходных</span></li>
+    </ul>
+  </div>
+  <p class="hero-hint"><span class="hint-desk">Ведите мышкой по таблице: сквозь линзы всё чётко</span><span class="hint-touch">Коснитесь таблицы, очки прилетят туда</span></p>
+  <a class="hero-down" href="#vitrina" aria-label="Листать вниз"><span></span></a>
+</section>
+
+<!-- бегущая строка брендов -->
+<div class="brands" aria-label="Бренды в салоне">
+  <div class="brands-track">
+    <span>Ray-Ban</span><i></i><span>Vogue</span><i></i><span>Armani Exchange</span><i></i><span>ZEISS</span><i></i><span>Nano Vista</span><i></i><span>ACUVUE</span><i></i>
+    <span aria-hidden="true">Ray-Ban</span><i></i><span aria-hidden="true">Vogue</span><i></i><span aria-hidden="true">Armani Exchange</span><i></i><span aria-hidden="true">ZEISS</span><i></i><span aria-hidden="true">Nano Vista</span><i></i><span aria-hidden="true">ACUVUE</span><i></i>
+  </div>
+</div>
+
+<!-- ============ 2. Витрина 3D ============ -->
+<section class="vit sec-dark" id="vitrina">
+  <div class="sec-head">
+    <p class="kicker"><b>01</b> Витрина</p>
+    <h2 data-split>Покрутите. Сложите дужки. Загляните в&nbsp;шарнир.</h2>
+    <p class="sec-lead" data-reveal>Модели из каталога салона, собранные в 3D до винтика. Понравилась? Отложим, приходите примерить.</p>
+  </div>
+
+  <div class="vit-filter" role="tablist" aria-label="Фильтр моделей">
+    <button role="tab" aria-selected="true" data-filter="all">Все</button>
+    <button role="tab" aria-selected="false" data-filter="sun">Солнцезащитные</button>
+    <button role="tab" aria-selected="false" data-filter="optic">Для зрения</button>
+    <button role="tab" aria-selected="false" data-filter="kids">Детям</button>
+  </div>
+
+  <div class="vit-grid">
+    <div class="vit-stage">
+      <canvas class="vit-gl" aria-label="3D-модель очков. Потяните, чтобы повернуть"></canvas>
+      <div class="vit-load" aria-hidden="true"><span></span></div>
+      <p class="vit-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Потяните, чтобы повернуть</p>
+      <div class="vit-photo" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></g></svg><span class="bar"><i></i></span><em>Солнце</em></div>
+      <div class="vit-tools" role="toolbar" aria-label="Управление 3D">
+        <button type="button" data-view="front">Спереди</button>
+        <button type="button" data-view="three">3/4</button>
+        <button type="button" data-view="side">Сбоку</button>
+        <button type="button" data-act="fold" aria-pressed="false">Сложить дужки</button>
+        <button type="button" data-act="macro" aria-pressed="false">Шарнир крупно</button>
+      </div>
+    </div>
+
+    <aside class="vit-info" aria-live="polite">
+      <p class="vit-cat"></p>
+      <h3 class="vit-name"></h3>
+      <p class="vit-code"></p>
+      <p class="vit-about"></p>
+      <div class="vit-price"><b></b><s></s><span class="vit-badge"></span></div>
+      <div class="vit-lens">
+        <p class="label">Линзы в этой оправе</p>
+        <div class="seg" role="radiogroup" aria-label="Линзы"></div>
+        <p class="vit-lens-note"></p>
+      </div>
+      <div class="vit-cta">
+        <button class="btn btn-sun" type="button" data-book-model>Отложить и примерить</button>
+        <a class="btn btn-line-light" href="tel:+79382015558">Позвонить</a>
+      </div>
+      <p class="fine">Цены с сайта салона, сверка 22.11.2026. Наличие уточняйте по телефону.</p>
+    </aside>
+  </div>
+
+  <div class="vit-rail" aria-label="Модели"></div>
+</section>
+
+<!-- ============ 3. Линзы ============ -->
+<section class="lab sec-dark2" id="linzy">
+  <div class="lab-grid">
+    <div class="lab-copy">
+      <p class="kicker"><b>02</b> Линзы</p>
+      <h2 data-split>Одни диоптрии. Разная толщина.</h2>
+      <p class="sec-lead" data-reveal>Чем выше индекс, тем тоньше и аккуратнее линза в оправе. Поставьте свой рецепт и посмотрите на разрез.</p>
+
+      <div class="lab-ctrl" data-reveal>
+        <label class="lab-power">
+          <span class="label">Ваш рецепт, диоптрии</span>
+          <output class="lab-p">−4,00</output>
+          <input type="range" min="-10" max="6" step="0.25" value="-4" aria-label="Диоптрии">
+          <span class="lab-scale"><i>−10</i><i>0</i><i>+6</i></span>
+        </label>
+        <div class="lab-index">
+          <span class="label">Индекс линзы</span>
+          <div class="seg seg-light" role="radiogroup" aria-label="Индекс линзы">
+            <button role="radio" aria-checked="true" data-n="1.5">1.50</button>
+            <button role="radio" aria-checked="false" data-n="1.6">1.60</button>
+            <button role="radio" aria-checked="false" data-n="1.67">1.67</button>
+            <button role="radio" aria-checked="false" data-n="1.74">1.74</button>
+          </div>
+        </div>
+        <div class="lab-read">
+          <div><span class="label lab-key">Толщина края</span><b class="lab-edge">6,2</b><em>мм</em></div>
+          <div><span class="label">По сравнению с 1.50</span><b class="lab-thin">0</b><em>% тоньше</em></div>
+        </div>
+        <div class="lab-coat">
+          <span class="label">Покрытия</span>
+          <button type="button" class="tog" aria-pressed="true" data-coat="ar"><i></i>Просветление<small>меньше бликов</small></button>
+          <button type="button" class="tog" aria-pressed="false" data-coat="blue"><i></i>Синий фильтр<small>для экранов</small></button>
+          <button type="button" class="tog" aria-pressed="false" data-coat="photo"><i></i>Хамелеон<small>темнеет на солнце</small></button>
+        </div>
+        <p class="lab-note">Пунктир — та же линза с индексом 1.50. Расчёт для заготовки Ø65 мм, в оправе край тоньше. Точно скажет консультант.</p>
+        <div class="lab-pick">
+          <p><b>ZEISS ClearView 1,50 BlueGuard DuraVision Platinum UV</b> — 6&nbsp;000&nbsp;₽ за линзу. Тонкие, с защитой от синего света и УФ.</p>
+          <button class="btn btn-line-light btn-sm" type="button" data-book="Подбор линз">Подобрать линзы</button>
+        </div>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas class="lab-gl" aria-label="Линза в разрезе"></canvas>
+      <div class="lab-sun" aria-hidden="true"><span></span>Солнце</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. Детям ============ -->
+<section class="kids" id="deti">
+  <div class="kids-grid">
+    <div class="kids-copy">
+      <p class="kicker kicker-ink"><b>03</b> Кабинет охраны зрения детей</p>
+      <h2 data-split>Детское зрение — отдельным кабинетом</h2>
+      <p class="sec-lead" data-reveal>Врач проверит зрение и, если нужно, назначит курс на аппаратах. Процедуры идут в игровой форме, а пока ребёнок занят, вы ждёте рядом: у нас детская игровая.</p>
+      <div class="kids-price" data-reveal>
+        <div><b>от 700 ₽</b><span>обследование ребёнка</span></div>
+        <div><b>от 300 ₽</b><span>процедура на аппарате</span></div>
+      </div>
+      <button class="btn btn-ink" type="button" data-book="Ребёнку: проверка зрения" data-reveal>Записать ребёнка</button>
+      <blockquote class="kids-quote" data-reveal>
+        <p>«Особенно хотела отдельно отметить Викторию в кабинете охраны зрения. Такая чуткая девушка… Мой ребёнок в восторге от неё.»</p>
+        <cite>Аминат Магомедова, отзыв в 2ГИС</cite>
+      </blockquote>
+    </div>
+    <div class="kids-stage">
+      <canvas class="kids-gl" aria-label="Детская оправа Nano. Потяните, чтобы согнуть"></canvas>
+      <p class="kids-hint"><b>Потяните оправу в сторону.</b> Nano Vista гнутся и возвращаются на место. Без винтов, ломать нечего.</p>
+      <p class="kids-meter" aria-hidden="true">Изгиб <b>0°</b> · оправа цела</p>
+    </div>
+  </div>
+  <div class="kids-devices" data-reveal>
+    <p class="label">Аппараты в кабинете</p>
+    <ul class="dev-list"></ul>
+    <p class="fine">Курс и аппараты назначает врач после осмотра. Цены за процедуру с сайта салона, уточняйте при записи.</p>
+  </div>
+</section>
+
+<!-- ============ 5. Проверка зрения + «Стигма» ============ -->
+<section class="check" id="proverka">
+  <div class="check-grid">
+    <div class="check-story">
+      <p class="kicker kicker-ink"><b>04</b> Почему «Стигма»</p>
+      <h2 data-split>«Стигма» по-гречески «точка»</h2>
+      <p class="sec-lead" data-reveal>В оптике так называют идеальный фокус: точка мира попадает на сетчатку тоже точкой. Если глаз превращает точку в чёрточку, это астигматизм. Его часто не замечают годами, а проверить можно за минуту.</p>
+    </div>
+    <div class="astig" data-reveal>
+      <svg class="astig-fan" viewBox="-110 -110 220 220" aria-hidden="true"></svg>
+      <ol class="astig-steps">
+        <li>Снимите очки, если носите. Закройте ладонью один глаз.</li>
+        <li>Смотрите в центр круга с расстояния вытянутой руки.</li>
+        <li>Все линии одинаково чёрные и чёткие?</li>
+      </ol>
+      <div class="astig-btns">
+        <button class="btn btn-ink btn-sm" type="button" data-astig="same">Да, одинаковые</button>
+        <button class="btn btn-line btn-sm" type="button" data-astig="diff">Какие-то бледнее</button>
+      </div>
+      <div class="astig-res" hidden></div>
+    </div>
+  </div>
+
+  <div class="price-grid">
+    <article class="price" data-reveal>
+      <p class="price-name">Проверка зрения</p>
+      <p class="price-sum">от 500 ₽</p>
+      <p class="price-text">Острота зрения и подбор очков. Быстро, если нужен только рецепт.</p>
+      <button class="price-btn" type="button" data-book="Проверка зрения">Записаться</button>
+    </article>
+    <article class="price price-main" data-reveal>
+      <p class="price-name">Полная диагностика у офтальмолога</p>
+      <p class="price-sum">2 000 ₽</p>
+      <p class="price-text">Глазное дно, внутриглазное давление, биомикроскопия, острота зрения и подбор коррекции.</p>
+      <button class="price-btn" type="button" data-book="Полная диагностика">Записаться</button>
+    </article>
+    <article class="price" data-reveal>
+      <p class="price-name">Ночные линзы</p>
+      <p class="price-sum">1 500 ₽</p>
+      <p class="price-text">Подбор ортокератологических линз: надеваете на ночь, днём без очков.</p>
+      <button class="price-btn" type="button" data-book="Подбор ночных линз">Записаться</button>
+    </article>
+    <article class="price" data-reveal>
+      <p class="price-name">Контактные линзы</p>
+      <p class="price-sum">от 1 400 ₽</p>
+      <p class="price-text">ACUVUE OASYS, Silver ONCE 1 Day, цветные линзы. Подскажем, как привыкнуть.</p>
+      <button class="price-btn" type="button" data-book="Контактные линзы">Спросить</button>
+    </article>
+    <article class="price" data-reveal>
+      <p class="price-name">Подбор оправы</p>
+      <p class="price-sum">бесплатно</p>
+      <p class="price-text">Форма под лицо, посадка на переносице, длина дужек. Не торопим.</p>
+      <button class="price-btn" type="button" data-book="Подбор оправы">Прийти</button>
+    </article>
+  </div>
+  <p class="check-docs" data-reveal>Принимают врач-офтальмолог <b>Джамилат Ильясовна Акаева</b> и оптометрист <b>Зумруд Магомедовна Абдулагатова</b>.</p>
+</section>
+
+<!-- ============ 6. Мастерская ============ -->
+<section class="ws" id="masterskaya">
+  <div class="ws-pin">
+    <canvas class="ws-gl" aria-hidden="true"></canvas>
+    <div class="ws-head">
+      <p class="kicker kicker-ink"><b>05</b> Мастерская</p>
+      <h2 class="ws-title"><span data-ws="closed">Своя мастерская в салоне</span><span data-ws="open">Каждую деталь можно заменить</span><span data-ws="done">Собрали. Как новые.</span></h2>
+      <p class="ws-lead">Ставим линзы, чиним и подгоняем очки прямо здесь, без отправки в другой город. Простые очки бывают готовы, пока вы пьёте чай.</p>
+    </div>
+    <div class="ws-tags" aria-hidden="true">
+      <span class="tag" data-part="screw"><i></i>Винт шарнира<b>50 ₽</b></span>
+      <span class="tag" data-part="pad"><i></i>Носоупоры<b>100 ₽</b></span>
+      <span class="tag" data-part="lens"><i></i>Линзы в оправу<b>от 500 ₽</b></span>
+      <span class="tag" data-part="temple"><i></i>Правка дужек<b>500 ₽</b></span>
+      <span class="tag" data-part="bridge"><i></i>Сложная правка<b>1 000 ₽</b></span>
+    </div>
+    <ul class="ws-list"></ul>
+    <p class="ws-scroll" aria-hidden="true">Листайте: очки разберутся</p>
+  </div>
+</section>
+
+<!-- ============ 7. Отзывы ============ -->
+<section class="rev sec-dark" id="otzyvy">
+  <div class="rev-head">
+    <div class="rev-score" data-reveal>
+      <b class="rev-num">4,9</b>
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span>57 оценок и 49 отзывов в 2ГИС</span>
+    </div>
+    <h2 data-split>Что говорят те, кто уже носит наши очки</h2>
+  </div>
+  <div class="rev-track" tabindex="0" aria-label="Отзывы, листайте вбок"></div>
+  <div class="rev-nav">
+    <button type="button" class="rnd" data-rev="-1" aria-label="Назад">←</button>
+    <button type="button" class="rnd" data-rev="1" aria-label="Вперёд">→</button>
+    <a class="btn btn-line-light btn-sm" href="https://2gis.ru/kaspiysk/firm/70000001066877852/tab/reviews" target="_blank" rel="noopener">Все отзывы в 2ГИС</a>
+  </div>
+</section>
+
+<!-- ============ 8. Контакты ============ -->
+<section class="cont sec-dark" id="kontakty">
+  <div class="cont-grid">
+    <div>
+      <p class="kicker"><b>06</b> Контакты</p>
+      <h2 class="cont-addr" data-split>Каспийск, ул.&nbsp;Магомедали Магомеджанова,&nbsp;3</h2>
+      <p class="cont-sub" data-reveal>1 этаж. Остановка «Амет-Хана Султана, 6» в 150 метрах.</p>
+      <p class="cont-status" data-reveal><i></i><span>Ежедневно 9:00–19:00</span></p>
+      <div class="cont-btns" data-reveal>
+        <a class="btn btn-sun" href="tel:+79382015558">+7 938 201-55-58</a>
+        <a class="btn btn-line-light" data-wa href="#">WhatsApp</a>
+        <a class="btn btn-line-light" href="https://2gis.ru/kaspiysk/firm/70000001066877852" target="_blank" rel="noopener">Маршрут в 2ГИС</a>
+        <a class="btn btn-line-light" href="https://yandex.ru/maps/org/stigma/156972805048/" target="_blank" rel="noopener">Яндекс Карты</a>
+      </div>
+    </div>
+    <ul class="cont-facts" data-reveal>
+      <li><b>Оплата</b><span>Карта, наличные, перевод, QR-код</span></li>
+      <li><b>Доступно</b><span>Пандус, вход с детской коляской</span></li>
+      <li><b>Доставка</b><span>Отправим готовые очки в другой город</span></li>
+      <li><b>Почта</b><span><a href="mailto:info@stigma-kaspiysk.ru">info@stigma-kaspiysk.ru</a></span></li>
+    </ul>
+  </div>
+  <p class="cont-big" aria-hidden="true">Стигма</p>
+</section>
+</main>
+
+<footer class="ft">
+  <p class="ft-warn">Имеются противопоказания. Необходима консультация специалиста.</p>
+  <p>Сеть салонов оптики «Стигма» с 1998 года. Цены на сайте носят информационный характер и не являются публичной офертой.</p>
+  <p>Отзывы взяты из карточки салона в 2ГИС. Названия брендов принадлежат их владельцам.</p>
+</footer>
+
+<div class="dock" aria-label="Быстрая связь">
+  <button class="btn btn-sun" type="button" data-book>Записаться</button>
+  <a class="dock-call" href="tel:+79382015558" aria-label="Позвонить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></a>
+</div>
+
+<nav class="mnav" aria-label="Меню" hidden>
+  <a href="#vitrina">Очки в 3D</a><a href="#linzy">Линзы</a><a href="#deti">Детям</a><a href="#proverka">Проверка зрения</a><a href="#masterskaya">Мастерская</a><a href="#otzyvy">Отзывы</a><a href="#kontakty">Контакты</a>
+  <a class="mnav-phone" href="tel:+79382015558">+7 938 201-55-58</a>
+</nav>
+
+<dialog class="book" aria-labelledby="book-title">
+  <form method="dialog" class="book-form" novalidate>
+    <button class="book-x" value="close" aria-label="Закрыть">×</button>
+    <p class="kicker kicker-ink">Запись в «Стигму»</p>
+    <h3 id="book-title">Когда вам удобно?</h3>
+    <fieldset><legend class="label">Что нужно</legend><div class="chips" data-group="service"></div></fieldset>
+    <p class="book-model" hidden></p>
+    <fieldset><legend class="label">День</legend><div class="chips" data-group="day"></div></fieldset>
+    <fieldset><legend class="label">Время</legend><div class="chips" data-group="time"></div></fieldset>
+    <div class="book-row">
+      <label><span class="label">Имя</span><input name="name" autocomplete="given-name" placeholder="Как к вам обращаться"></label>
+      <label><span class="label">Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7"></label>
+    </div>
+    <label><span class="label">Комментарий</span><input name="note" placeholder="Например: нужны очки для водителя"></label>
+    <div class="book-send">
+      <a class="btn btn-sun" data-send="wa" href="#" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+      <a class="btn btn-line" href="tel:+79382015558">Позвонить</a>
+      <button class="btn btn-line" type="button" data-send="copy">Скопировать</button>
+    </div>
+    <p class="fine">Сайт ничего не хранит: сообщение уходит прямо в WhatsApp салона. Подтвердим время ответным сообщением.</p>
+  </form>
+</dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
